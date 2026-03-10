@@ -52,8 +52,14 @@ const ContactSection = () => {
           <h2 className="font-display font-semibold text-3xl md:text-4xl text-foreground mb-4 leading-tight">
             Lassen Sie uns sprechen.
           </h2>
-          <p className="text-muted-foreground font-body text-base mb-12">
+          <p className="text-muted-foreground font-body text-base mb-2">
             Wir melden uns innerhalb von 24 Stunden bei Ihnen.
+          </p>
+          <p className="text-muted-foreground font-body text-sm mb-12">
+            Oder schreiben Sie uns direkt:{" "}
+            <a href="mailto:info@vogthospitality.com" className="text-primary underline underline-offset-2 hover:text-primary/80 transition-colors">
+              info@vogthospitality.com
+            </a>
           </p>
           <form onSubmit={handleSubmit} className="space-y-5">
             <div>
