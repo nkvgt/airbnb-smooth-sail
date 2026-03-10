@@ -7,7 +7,7 @@ const FooterSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           <div>
             <p className="font-display font-semibold text-xl text-primary-foreground mb-2">
-              [LOGO VOGT HOSPITALITY SERVICES]
+              Vogt Hospitality Services
             </p>
             <p className="text-primary-foreground/50 font-body text-sm">
               Professionelles Airbnb-Management
