@@ -1,21 +1,4 @@
 import { motion } from "framer-motion";
-import {
-  BarChart,
-  Bar,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  ResponsiveContainer,
-  Cell,
-  Legend,
-} from "recharts";
-
-const data = [
-  { name: "Auslastung", vorher: 58, nachher: 68, unit: "%" },
-  { name: "Umsatz", vorher: 1740, nachher: 2088, unit: "€" },
-  { name: "Bewertung", vorher: 4.2, nachher: 4.7, unit: "★" },
-];
 
 const CaseStudySection = () => {
   return (
