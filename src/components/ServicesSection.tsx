@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MessageSquare, Key, Sparkles, BarChart3, Wrench } from "lucide-react";
+import { MessageSquare, Key, Sparkles, BarChart3, Wrench, TrendingUp } from "lucide-react";
 
 const services = [
   {
@@ -26,6 +26,11 @@ const services = [
     icon: Wrench,
     title: "Wartung & Handwerkerkoordination",
     description: "Schnelle Reaktion bei Reparaturen und vorausschauende Instandhaltung.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Reporting & Umsatzsteigerung",
+    description: "Transparente Berichte und datenbasierte Strategien für höhere Einnahmen.",
   },
 ];
 

@@ -13,13 +13,13 @@ const AboutSection = () => {
             <div className="space-y-5 text-muted-foreground font-body text-base leading-relaxed max-w-xl">
               <p>
                 Vogt Hospitality Services ist auf das professionelle Management von Ferienimmobilien spezialisiert. 
-                Als erfahrener Co-Hosting-Partner betreuen wir Ihre Immobilie ganzheitlich — von der Gästekommunikation 
-                über die Reinigung bis hin zur strategischen Vermarktung.
+                Unsere Erfahrung basiert auf dem erfolgreichen Betrieb eines familiengeführten Beispielobjekts — 
+                dort haben wir unsere Prozesse perfektioniert, bevor wir sie für weitere Eigentümer geöffnet haben.
               </p>
               <p>
-                Unser Anspruch ist es, für Eigentümer maximale Entlastung bei höchster Qualität zu schaffen. 
-                Jede Immobilie wird individuell betreut, weil wir wissen: Vertrauen entsteht durch Ergebnisse, 
-                nicht durch Versprechen.
+                Als Co-Hosting-Partner betreuen wir Ihre Immobilie ganzheitlich: von der Gästekommunikation 
+                über Reinigung und Wartung bis hin zur strategischen Vermarktung. 
+                Vertrauen entsteht durch Ergebnisse, nicht durch Versprechen.
               </p>
             </div>
           </div>

@@ -33,6 +33,7 @@ const Navigation = () => {
         <div className="md:hidden bg-primary/95 backdrop-blur-sm px-6 pb-6 space-y-4">
           <span onClick={() => scrollTo("ueber-uns")} className={`${linkClass} block`}>Über uns</span>
           <span onClick={() => scrollTo("leistungen")} className={`${linkClass} block`}>Leistungen</span>
+          <span onClick={() => scrollTo("fallstudie")} className={`${linkClass} block`}>Fallstudie</span>
           <span onClick={() => scrollTo("kontakt")} className={`${linkClass} block`}>Kontakt</span>
         </div>
       )}
