@@ -15,8 +15,8 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-primary/80" />
       <div className="relative z-10 container mx-auto px-6 lg:px-16">
         <div className="max-w-2xl">
-          <p className="text-primary-foreground/60 font-body text-sm tracking-[0.2em] uppercase mb-6">
-            [LOGO VOGT HOSPITALITY SERVICES]
+          <p className="text-primary-foreground font-display font-semibold text-lg tracking-tight mb-6">
+            Vogt Hospitality Services
           </p>
           <h1 className="font-display font-semibold text-4xl md:text-5xl lg:text-6xl text-primary-foreground leading-tight mb-6">
             Stressfrei.<br />
