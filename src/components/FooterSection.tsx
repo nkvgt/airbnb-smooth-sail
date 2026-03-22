@@ -1,4 +1,5 @@
-import { Mail, Phone } from "lucide-react";
+import { Mail } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const FooterSection = () => {
   return (
@@ -15,22 +16,18 @@ const FooterSection = () => {
           </div>
           <div className="space-y-3">
             <p className="font-display font-semibold text-sm text-primary-foreground mb-3">Kontakt</p>
-            <a href="mailto:info@vogthospitality.at" className="flex items-center gap-2 text-primary-foreground/70 font-body text-sm">
+            <a href="mailto:info@vogthospitality.com" className="flex items-center gap-2 text-primary-foreground/70 font-body text-sm">
               <Mail className="w-4 h-4" strokeWidth={1.5} />
-              info@vogthospitality.at
-            </a>
-            <a href="tel:+436601234567" className="flex items-center gap-2 text-primary-foreground/70 font-body text-sm">
-              <Phone className="w-4 h-4" strokeWidth={1.5} />
-              +43 660 1234567
+              info@vogthospitality.com
             </a>
           </div>
           <div>
             <p className="font-display font-semibold text-sm text-primary-foreground mb-3">Impressum</p>
             <p className="text-primary-foreground/50 font-body text-xs leading-relaxed">
-              Vogt Hospitality Services<br />
-              Musterstraße 1, 1010 Wien<br />
-              Österreich<br />
-              UID-Nr.: ATU00000000
+              Vogt &amp; Schwab GbR<br />
+              Nikolausstr. 26, 54317 Kasel<br />
+              Deutschland<br />
+              UID-Nr.: DE454046141
             </p>
           </div>
         </div>
@@ -39,12 +36,12 @@ const FooterSection = () => {
             © {new Date().getFullYear()} Vogt Hospitality Services. Alle Rechte vorbehalten.
           </p>
           <div className="flex gap-6">
-            <a href="#" className="text-primary-foreground/40 font-body text-xs hover:text-primary-foreground/60">
+            <Link to="/datenschutz" className="text-primary-foreground/40 font-body text-xs hover:text-primary-foreground/60">
               Datenschutz
-            </a>
-            <a href="#" className="text-primary-foreground/40 font-body text-xs hover:text-primary-foreground/60">
+            </Link>
+            <Link to="/impressum" className="text-primary-foreground/40 font-body text-xs hover:text-primary-foreground/60">
               Impressum
-            </a>
+            </Link>
           </div>
         </div>
       </div>
